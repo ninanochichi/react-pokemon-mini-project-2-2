@@ -14,7 +14,7 @@ function Search() {
       <div className="max-w-2xl mx-auto mb-10">
         <input
           type="text"
-          placeholder="포켓몬 이름을 입력하세요..."
+          placeholder="포켓몬 이름을 입력하세요"
           className="w-full p-4 rounded-2xl border-4 border-yellow-400 shadow-lg focus:outline-none text-xl font-bold"
           onChange={(e) => setSearchTerm(e.target.value)}
         />

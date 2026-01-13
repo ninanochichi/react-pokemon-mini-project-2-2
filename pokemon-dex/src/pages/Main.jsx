@@ -8,7 +8,7 @@ function Main() {
   if (status === "loading")
     return (
       <div className="text-center mt-20 text-2xl font-bold">
-        포켓몬 데이터를 불러오는 중...
+        포켓몬 데이터를 불러오는 중
       </div>
     );
   if (status === "failed")
