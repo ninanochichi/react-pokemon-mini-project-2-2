@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@import url("https://cdn.jsdelivr.net/gh/눈누/fonts@latest/YourFontName.css");
+
+body {
+  font-family: "YourFontName", sans-serif;
+}
